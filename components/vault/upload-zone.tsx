@@ -36,7 +36,7 @@ export function UploadZone() {
         className={cn(
           "flex flex-col items-center gap-5 border-2 border-dashed bg-card p-8 text-center shadow-md transition-all sm:p-12",
           dragging &&
-            "translate-x-0.5 translate-y-0.5 bg-primary text-primary-foreground shadow-xs"
+          "translate-x-0.5 translate-y-0.5 bg-primary text-primary-foreground shadow-xs"
         )}
       >
         <span className="flex size-16 items-center justify-center border-2 bg-primary text-primary-foreground shadow-md">
@@ -74,18 +74,20 @@ export function UploadZone() {
         </Button>
 
         <div className="flex flex-wrap justify-center gap-2">
-          {CATEGORIES.map((c) => (
-            <span
-              key={c.key}
-              className={cn(
-                "inline-flex items-center gap-1.5 border-2 px-2 py-1 text-xs font-bold shadow-xs",
-                c.tone
-              )}
-            >
-              <c.icon className="size-3.5" />
-              {c.label}
-            </span>
-          ))}
+          {CATEGORIES
+            .filter((c) => !["notes", "passwords"].includes(c.key))
+            .map((c) => (
+              <span
+                key={c.key}
+                className={cn(
+                  "inline-flex items-center gap-1.5 border-2 px-2 py-1 text-xs font-bold shadow-xs",
+                  c.tone
+                )}
+              >
+                <c.icon className="size-3.5" />
+                {c.label}
+              </span>
+            ))}
         </div>
       </div>
 

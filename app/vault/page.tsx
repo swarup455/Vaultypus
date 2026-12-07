@@ -11,7 +11,7 @@ const headerButton =
 export default function VaultPage() {
   return (
     <main className="min-h-screen">
-      <header className="mx-auto flex max-w-5xl items-center justify-between gap-2 p-3 sm:gap-3 sm:p-8">
+      <header className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-3 sm:gap-3 sm:p-8">
         <div className="flex items-center gap-2">
           <span className="flex size-9 items-center justify-center border-2 bg-primary text-primary-foreground sm:size-10">
             <FolderLock className="size-4 sm:size-5" />
