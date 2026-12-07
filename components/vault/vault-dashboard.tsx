@@ -16,6 +16,7 @@ import { cn } from "@/lib/utils"
 
 import { FileList } from "./file-list"
 import { ImageGrid } from "./image-grid"
+import { NotesGrid } from "./notes-grid"
 import { StorageProgress } from "./storage-progress"
 import { UploadZone } from "./upload-zone"
 import {
@@ -26,6 +27,7 @@ import {
   sumMb,
   type Category,
 } from "./vault-data"
+import { PasswordsGrid } from "./password-grid"
 
 const tabClass = cn(
   "flex shrink-0 cursor-pointer items-center gap-2 border-2 bg-card px-4 py-2 text-sm font-bold shadow-sm outline-none transition-all",
@@ -250,6 +252,10 @@ export function VaultDashboard() {
         <Tabs.Panel key={c.key} value={c.key} className={panelClass}>
           {c.key === "images" ? (
             <ImageGrid category={c} onUploadClick={() => setTab("upload")} />
+          ) : c.key === "notes" ? (
+            <NotesGrid category={c} />
+          ) : c.key === "passwords" ? (
+            <PasswordsGrid category={c} />
           ) : (
             <FileList category={c} onUploadClick={() => setTab("upload")} />
           )}

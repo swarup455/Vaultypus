@@ -44,11 +44,31 @@
   --radius-3xl: 0px;
   --radius-full: 0px;
 
-  --shadow-xs: 1px 1px 0 var(--border);
+  /*--radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-2xl: 24px;
+  --radius-3xl: 28px;
+  --radius-full: 9999px; */
+
+  /* --shadow-xs: 1px 1px 0 var(--border);
   --shadow-sm: 2px 2px 0 var(--border);
   --shadow-md: 4px 4px 0 var(--border);
   --shadow-lg: 6px 6px 0 var(--border);
-  --shadow-xl: 8px 8px 0 var(--border);
+  --shadow-xl: 8px 8px 0 var(--border); */
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-xl: none;
+}
+
+@layer base {
+  [class*="border-2"] {
+    border-radius: var(--radius-md);
+  }
 }
 
 /* LIGHT THEME */
