@@ -48,7 +48,7 @@ export function FileList({
       {category.files.map((file) => (
         <li
           key={file.id}
-          className="flex items-center gap-3 border-2 bg-card p-3 shadow-sm"
+          className="w-full min-w-0 flex items-center gap-3 border-2 bg-card p-3 shadow-sm"
         >
           <span
             className={cn(
