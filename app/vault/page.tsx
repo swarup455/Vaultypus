@@ -12,20 +12,16 @@ export default function VaultPage() {
   return (
     <main className="min-h-screen">
       <header className="mx-auto flex max-w-5xl items-center justify-between gap-2 p-3 sm:gap-3 sm:p-8">
-        <Link href="/" className="flex items-center gap-2">
+        <div className="flex items-center gap-2">
           <span className="flex size-9 items-center justify-center border-2 bg-primary text-primary-foreground sm:size-10">
             <FolderLock className="size-4 sm:size-5" />
           </span>
-          <span className="font-heading text-xl font-black tracking-tight sm:text-2xl">
-            VAULTYPUS
-          </span>
-        </Link>
-
-        <div className="flex items-center gap-2 sm:gap-3">
           <span className="h-9 sm:h-10 flex justify-center items-center border-2 bg-secondary px-4 text-sm font-bold text-secondary-foreground sm:inline-flex">
             vault-7f3a92
           </span>
+        </div>
 
+        <div className="flex items-center gap-2 sm:gap-3">
           <Link
             href="/vault/settings"
             aria-label="Settings"
